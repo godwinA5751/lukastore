@@ -20,8 +20,9 @@ function renderOrderSummary() {
         js-cart-item-container-${matchingProduct.id}">
         
         <div class="cart-item-details-grid">
-          <img class="product-image"
-            src="${matchingProduct.image}">
+          <div class="product-image">
+            <img src="${matchingProduct.image}">
+          </div>
 
           <div class="cart-item-details">
             <div class="product-name">
