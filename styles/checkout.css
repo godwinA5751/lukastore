@@ -67,11 +67,17 @@ a{
   justify-content: space-around;
 } */
 
+.page-title{
+  margin: 5% 0 0 7%;
+  font-size: 1.3em;
+  color: var(--black-color);
+}
+
 .order-summary{
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   padding: 10px;
-  margin: 5%;
+  margin: 1% 5%;
   width: 70%;
 }
 
@@ -122,6 +128,11 @@ a{
     width: 80%;
     display: grid;
     grid-template-columns: repeat(1, 1fr);
+  }
+
+  .page-title{
+    margin: 5% 0 0 7%;
+    font-size: 1.3em;
   }
 }
 
