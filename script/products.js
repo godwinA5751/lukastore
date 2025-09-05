@@ -25,14 +25,14 @@ export const products = [
   {
     id: '00003',
     image: 'images/shoe3.jpg',
-    name: '',
+    name: 'Green Pam',
     price: 15000,
   },
   {
     id: '00004',
     image: 'images/shoe4.jpg',
-    name: '',
-    price: 0
+    name: 'Green Slippers',
+    price: 15000
   }, {
     id: '00005',
     image: 'images/shoe5.jpg',
@@ -48,14 +48,14 @@ export const products = [
   {
     id: '00007',
     image: 'images/shoe7.jpg',
-    name: 'Ladies Shoe',
+    name: 'Swed Pam',
     price: 15000,
   },
   {
     id: '00008',
     image: 'images/shoe8.jpg',
-    name: '',
-    price: 0
+    name: 'Black Pams',
+    price: 15000
   }, {
     id: '00009',
     image: 'images/shoe9.jpg',
@@ -71,13 +71,13 @@ export const products = [
   {
     id: '00011',
     image: 'images/shoe11.jpg',
-    name: 'Ladies Shoe',
+    name: 'Men Shoe',
     price: 15000,
   },
   {
     id: '00012',
     image: 'images/shoe12.jpg',
-    name: '',
-    price: 0
+    name: 'Skin Loafers',
+    price: 15000
   }
 ]

@@ -13,10 +13,10 @@ function renderCheckoutHeader() {
         </a>
       </div>
       <div class="checkout-header-middle-section">
-      Checkout (<a class="js-return-to-home-link" href="product.html">${cartQuantity}</a> items)
+      Checkout (<a class="js-return-to-home-link" href="product.html">${cartQuantity} items</a>)
       </div>
       <div class="checkout-header-right-section">
-        <img src="images/icons/checkout-lock-icon.png">
+        <img src="images/checkout-lock-icon.png">
       </div>
     </div>
     `;
@@ -27,7 +27,7 @@ function renderCheckoutHeader() {
 // Updates the cart quantity in the header
 function updateCartQuantity() {
     const cartQuantity = calculateCartQuantity();
-    document.querySelector('.js-return-to-home-link').textContent = `${cartQuantity}`;
+    document.querySelector('.js-return-to-home-link').textContent = `${cartQuantity} items`;
 }
 
 // Update individual product quantity display
@@ -98,25 +98,25 @@ function renderOrderSummary() {
         cartSummaryHtml += `
         <div class="cart-item-container js-cart-item-container js-cart-item-container-${matchingProduct.id}">
             <div class="cart-item-details-grid">
-            <div class="product-image">
-                <img src="${matchingProduct.image}" alt="${matchingProduct.name}">
-            </div>
-            <div class="cart-item-details">
-                <div class="product-name">
-                ${matchingProduct.name}
+                <div class="product-image">
+                    <img src="${matchingProduct.image}" alt="${matchingProduct.name}">
                 </div>
-                <div class="product-price">
-                &#x20A6;${Number(matchingProduct.price).toLocaleString()}
+                <div class="cart-item-details">
+                    <div class="product-name">
+                        ${matchingProduct.name}
+                    </div>
+                    <div class="product-price">
+                        &#x20A6;${Number(matchingProduct.price).toLocaleString()}
+                    </div>
+                    <div class="product-quantity js-product-quantity-${matchingProduct.id}">
+                        <span>
+                            Quantity: <span class="update-quantity-link link-primary js-delete-link js-delete-link-${matchingProduct.id}" data-product-id="${matchingProduct.id}">-
+                            </span> <span class="quantity-label js-quantity-label-${matchingProduct.id}">${cartItem.quantity}</span> 
+                            <span class="update-quantity-link link-primary js-update-link" data-product-id="${matchingProduct.id}">+
+                            </span>
+                        </span>
+                    </div>
                 </div>
-                <div class="product-quantity js-product-quantity-${matchingProduct.id}">
-                <span>
-                    Quantity: <span class="update-quantity-link link-primary js-delete-link js-delete-link-${matchingProduct.id}" data-product-id="${matchingProduct.id}">-
-                    </span> <span class="quantity-label js-quantity-label-${matchingProduct.id}">${cartItem.quantity}</span> 
-                    <span class="update-quantity-link link-primary js-update-link" data-product-id="${matchingProduct.id}">+
-                    </span>
-                </span>
-                </div>
-            </div>
             </div>
         </div>
         `;
