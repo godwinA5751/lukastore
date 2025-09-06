@@ -27,9 +27,11 @@ body {
 
 header {
   width: 100%;
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 100;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   padding: 5px 20px;
   background: url(/images/light\ mode\ background.jpg);
   background-position: center;
@@ -115,6 +117,76 @@ nav button:focus {
   display: none; /* Hidden by default */
 }
 
+main{
+  margin-top: 18%;
+}
+
+.form-field{
+  background-image: url(/images/shoe12.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-clip: border-box;
+  height: 50vh;
+  width: 50%;
+  margin: 5% auto;
+}
+
+form{
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 5% auto;
+  width: 100%;
+  padding: 20px 0 30px 0;
+}
+
+h2{
+  color: wheat;
+  margin-bottom: 2%;
+}
+
+.input-field{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+
+input, textarea{
+  padding: 5px 10px;
+  margin: 10px 0;
+  border: 1px solid wheat;
+  color: white;
+  background: transparent;
+  width: 40%;
+  border-radius: 5px;
+}
+
+input::placeholder, textarea::placeholder{
+  color: white;
+}
+
+.submit{
+  border: 1px solid wheat;
+  background: transparent;
+  color: wheat;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 7px;
+  transition: color 0.8s,
+              border 0.9s,
+              background 1s ease;
+}
+
+.submit:hover{
+  border: none;
+  background: wheat;
+  color: brown;
+}
+
 /* Mobile Styles */
 @media screen and (max-width: 768px) {
   .nav__menu {
@@ -168,5 +240,26 @@ nav button:focus {
   
   .menu-overlay.active {
     display: block;
+  }
+
+  .form-field{
+    width: 100%;
+  }
+
+  input, textarea{
+    width: 40%;
+  }
+}
+
+@media screen and (max-width: 480px){
+  input, textarea{
+    padding: 10px;
+    font-size: 1em;
+    width: 70%;
+  }
+
+  .submit{
+    padding: 10px 20px;
+    font-size: 1.1em;
   }
 }

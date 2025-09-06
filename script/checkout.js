@@ -110,10 +110,10 @@ function renderOrderSummary() {
                     </div>
                     <div class="product-quantity js-product-quantity-${matchingProduct.id}">
                         <span>
-                            Quantity: <span class="update-quantity-link link-primary js-delete-link js-delete-link-${matchingProduct.id}" data-product-id="${matchingProduct.id}">-
-                            </span> <span class="quantity-label js-quantity-label-${matchingProduct.id}">${cartItem.quantity}</span> 
-                            <span class="update-quantity-link link-primary js-update-link" data-product-id="${matchingProduct.id}">+
-                            </span>
+                            Quantity: <button class="update-quantity-link link-primary js-delete-link js-delete-link-${matchingProduct.id}" data-product-id="${matchingProduct.id}">-
+                            </button> <span class="quantity-label js-quantity-label-${matchingProduct.id}">${cartItem.quantity}</span> 
+                            <button class="update-quantity-link link-primary js-update-link" data-product-id="${matchingProduct.id}">+
+                            </button>
                         </span>
                     </div>
                 </div>

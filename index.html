@@ -42,9 +42,13 @@
               Shop now <i class="uil uil-angle-double-right"></i>
             </button>
           </a>
-          <div class="search">
-            <input type="search" name="products-search" id="products" placeholder="What are you looking for "><i class="uil uil-search"></i>
-          </div>
+          <form action="/product.html" method="get" role="search" class="search">
+            <input type="search" inputmode="search"
+             name="products-search" id="products"
+             placeholder="What are you looking for"
+             aria-label="Search for products">
+            <i class="uil uil-search"></i>
+          </form>
         </div>
       </div>
       <div class="categories">
@@ -57,7 +61,7 @@
             <div class="images">
               <img src="./images/shoe12.jpg" alt="filter shoe">
             </div>
-            <span>&#x20A6 20,000</span>
+            <span>&#x20A6 10,000</span>
             <span>Jean Slippers</span>
           </div>
           <div class="shoe-desc">
