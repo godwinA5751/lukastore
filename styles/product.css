@@ -120,7 +120,7 @@ nav button:focus {
 }
 
 main{
-  margin-top: 18%;
+  margin-top: 5%;
 }
 
 .js-products {
@@ -306,6 +306,10 @@ main{
 
   .header-link{
     margin-left: 10%;
+  }
+
+  main{
+    margin-top: 18%;
   }
 
 }

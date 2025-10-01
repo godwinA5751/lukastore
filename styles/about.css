@@ -118,7 +118,7 @@ nav button:focus {
 }
 
 main{
-  margin-top: 18%;
+  margin-top: 5%;
 }
 
 /* Mobile Styles */
@@ -174,5 +174,9 @@ main{
   
   .menu-overlay.active {
     display: block;
+  }
+
+  main{
+    margin-top: 18%;
   }
 }

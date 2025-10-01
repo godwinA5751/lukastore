@@ -1,0 +1,13 @@
+{
+  "liveServer.settings.port": 5501,
+  "liveServer.settings.host": "http://localhost:5500",
+  "liveServer.settings.proxy": {
+    "proxyUri": "http://localhost:5500"
+  },
+  "liveServer.settings.useWebExt": true,
+  "liveServer.settings.wait": 50,
+  "liveServer.settings.mount": [
+
+  ],
+  "liveServer.settings.useLocalIp": true
+}

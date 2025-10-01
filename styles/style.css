@@ -119,7 +119,8 @@ nav button:focus {
 }
 
 main{
-  margin-top: 20%;
+  margin-top: 10%;
+  max-height: 100vh;
 }
 
 .container{
@@ -308,6 +309,10 @@ input, input::placeholder{
   
   .menu-overlay.active {
     display: block;
+  }
+
+  main{
+    margin-top: 18%;
   }
 
   .container{

@@ -118,7 +118,7 @@ nav button:focus {
 }
 
 main{
-  margin-top: 18%;
+  margin-top: 5%;
 }
 
 .form-field{
@@ -240,6 +240,10 @@ input::placeholder, textarea::placeholder{
   
   .menu-overlay.active {
     display: block;
+  }
+
+  main{
+    margin-top: 18%;
   }
 
   .form-field{

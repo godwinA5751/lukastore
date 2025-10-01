@@ -49,7 +49,7 @@ header{
 }
 
 main{
-  margin-top: 20%;
+  margin-top: 5%;
 }
 
 .checkout-header-left-section{
@@ -153,12 +153,20 @@ a{
 }
 
 @media screen and (max-width: 800px){
+  main{
+    margin-top: 20%;
+  }
+
   .order-summary{
     width: 85%;
   }
 }
 
 @media screen and (max-width: 600px){
+   main{
+    margin-top: 18%;
+  }
+
   .order-summary{
     margin: auto;
     width: 80%;
