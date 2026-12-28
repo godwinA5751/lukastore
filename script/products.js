@@ -42,7 +42,7 @@ export const products = [
   {
     id: '00006',
     image: 'images/shoe6.jpg',
-    name: 'Men Pams',
+    name: 'Ladies Pams',
     price: 15000,
   },
   {
